@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #060505;
+    min-height: 100vh;
+}
+
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 400px));
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.Card{
+    width: 400px;
+    background: #fff;
+    border-radius: 30px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.top img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    object-fit: cover;
+}
+
+.top button{
+    padding: 8px 18px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.center{
+    margin-top: 40px;
+}
+
+.center h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.center h3 span{
+    font-size: 18px;
+    color: gray;
+    font-weight: 400;
+    margin-left: 8px;
+}
+
+.center h2{
+    font-size: 52px;
+    margin-top: 8px;
+    line-height: 1.05;
+    font-weight: bold;
+}
+
+.tag{
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.tag h4{
+    background: #ededed;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.bottom{
+    margin-top: 70px;
+    padding-top: 25px;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom h3{
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.bottom p{
+    color: gray;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.bottom button{
+    background: #111;
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.bottom button:hover{
+    background: #000;
+}
